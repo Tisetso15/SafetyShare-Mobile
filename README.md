@@ -2,7 +2,7 @@
 
 A comprehensive React Native safety application built with Expo, Supabase, and real-time features for community safety monitoring and emergency response.
 
-## 🚀 Features
+##  Features
 
 ### Core Safety Features
 - **SOS Emergency System**: One-tap emergency alerts with GPS location, photo, and audio capture
@@ -18,7 +18,7 @@ A comprehensive React Native safety application built with Expo, Supabase, and r
 - **Location Services**: GPS tracking for safety alerts and incident mapping
 - **Media Capture**: Photo and audio recording during emergencies
 
-## 📱 Tech Stack
+##  Tech Stack
 
 - **Frontend**: React Native with Expo SDK 53
 - **Backend**: Supabase (PostgreSQL, Auth, Storage, Realtime)
@@ -29,7 +29,7 @@ A comprehensive React Native safety application built with Expo, Supabase, and r
 - **AI**: Google Gemini AI for safety insights
 - **Notifications**: Twilio for SMS/WhatsApp alerts
 
-## 🛠️ Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Node.js 18+ 
@@ -96,7 +96,7 @@ npx expo run:ios
 npx expo run:android
 ```
 
-## 🗄️ Database Schema
+##  Database Schema
 
 The app uses the following main tables:
 - `users` - User profiles and authentication
@@ -109,7 +109,7 @@ The app uses the following main tables:
 - `incident_reports` - Safety incident reports
 - `crime_hotspots` - Crime hotspot data
 
-## 🔧 Development
+##  Development
 
 ### Project Structure
 ```
@@ -142,7 +142,7 @@ The app uses Supabase Realtime for:
 - Emergency contact status changes
 - Settings synchronization
 
-## 🚀 Deployment
+##  Deployment
 
 ### Expo Build
 ```bash
@@ -166,14 +166,14 @@ supabase functions deploy ssai-advice
 supabase functions deploy on-sos-triggered
 ```
 
-## 🔒 Security
+##  Security
 
 - **Row Level Security (RLS)**: All database tables have RLS policies
 - **API Key Management**: Sensitive keys stored in environment variables
 - **Authentication**: Supabase Auth with biometric support
 - **Data Encryption**: All sensitive data encrypted in transit and at rest
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Run TypeScript checks
@@ -186,7 +186,7 @@ npm test
 npm run check-setup
 ```
 
-## 📊 Monitoring
+##  Monitoring
 
 The app includes comprehensive error handling and logging:
 - Error boundaries for React components
@@ -194,7 +194,7 @@ The app includes comprehensive error handling and logging:
 - Real-time connection monitoring
 - Performance monitoring hooks
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -202,21 +202,22 @@ The app includes comprehensive error handling and logging:
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Support
+##  Support
 
 For support and questions:
 - Check the documentation in the `/docs` folder
 - Review the Supabase setup guide
 - Contact the development team
 
-## 🔄 Updates
+##  Updates
 
 The app supports over-the-air updates via Expo Updates. Users will automatically receive bug fixes and minor updates without app store approval.
 
 ---
+
 
 **SafetyShare** - Empowering communities through real-time safety awareness and emergency response. 
